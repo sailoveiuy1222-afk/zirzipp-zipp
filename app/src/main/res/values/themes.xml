@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.RoyalZoeScanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#00E5FF</item>
+        <item name="android:statusBarColor">#070B14</item>
+        <item name="android:navigationBarColor">#070B14</item>
+    </style>
+</resources>

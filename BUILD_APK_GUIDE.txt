@@ -1,0 +1,17 @@
+RoyalZoe Scanner Android (.apk) Project
+=======================================
+
+ဖုန်းပေါ်မှာ App Icon နဲ့ ဖွင့်သုံးနိုင်တဲ့ `.apk` ရဖို့ နည်းလမ်း (၂) ခု:
+
+၁။ GitHub Actions နဲ့ .apk တိုက်ရိုက် Build လုပ်နည်း (အလွယ်ဆုံး - PC မလို)
+   - ဒီ `RoyalZoe_APK_Project` folder ထဲက ဖိုင်တွေကို GitHub repository အသစ်တစ်ခုထဲ တင်လိုက်ပါ။
+   - GitHub repo ရဲ့ `Actions` tab ထဲသွားပြီး `Build RoyalZoe APK` workflow ကို run လိုက်ပါ။
+   - ပြီးရင် Artifacts ထဲက `RoyalZoeScanner-debug-apk` ကို download ဆွဲလိုက်ရင် `app-debug.apk` ရပါပြီ။
+
+၂။ Android Studio / Gradle ရှိတဲ့ စက်မှာ Build လုပ်နည်း
+   - Folder ထဲမှာ `gradle assembleDebug` run လိုက်ပါ။
+   - ထွက်လာမယ့် APK file: `app/build/outputs/apk/debug/app-debug.apk`
+
+အသုံးပြုပုံ:
+   - Termux ထဲမှာ `python zoe_super_app.py` run ထားပါ (default `http://127.0.0.1:8765`)။
+   - ဖုန်းထဲမှာ install လုပ်ထားတဲ့ `RoyalZoe Scanner` APK ကို နှိပ်ဖွင့်ပြီး သုံးနိုင်ပါပြီ (URL ပြောင်းရင် အပေါ် bar မှာ URL အသစ်ထည့်ပြီး `GO` နှိပ်နိုင်ပါတယ်)။
